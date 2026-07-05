@@ -21,12 +21,12 @@ The project was created using Microsoft Excel and focuses on presenting key metr
 
 The BrewMetrics Coffee Dashboard aims to:
 
-- Track total sales and revenue performance
-- Monitor top-selling coffee products
-- Analyze customer purchasing trends
-- Compare sales performance across different periods
-- Identify peak business hours and high-performing product categories
-- Provide a clear visual summary of overall business performance
+- Track total sales and revenue performance.
+- Monitor top-selling coffee products.
+- Analyze customer purchasing trends.
+- Compare sales performance across different periods.
+- Identify peak business hours and high-performing product categories.
+- Provide a clear visual summary of overall business performance.
 
 
 ## Data Source
