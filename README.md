@@ -68,4 +68,13 @@ The BrewMetrics dashboard uses multiple Excel visualizations to transform raw da
 - **Category Breakdown:** Pie chart showing distribution of sales across product categories  
 - **Key Performance Indicators (KPIs):** Summary cards for total revenue, total orders, and average order value  
 - **Interactive Filters:** Slicers used to filter data by date, product type, and location for deeper analysis
-  
+
+## Workbook contents
+
+The repository contains `coffeeOrdersData Raw.xlsx` only. The dashboard image above is an embedded screenshot, not a separate reproducible sheet.
+
+- `orders` (1,000 data rows): populated order fields include `Order ID`, `Order Date`, `Customer ID`, `Product ID`, `Quantity` and `Sales`. Customer and product attributes are left as blank placeholders for lookup.
+- `customers` (1,000 data rows): keyed by `Customer ID`, supplying `Customer Name`, `Email`, `Phone Number`, `Address Line 1`, `City`, `Country`, `Postcode` and `Loyalty Card`.
+- `products` (48 data rows): keyed by `Product ID`, supplying `Coffee Type`, `Roast Type`, `Size`, `Unit Price`, `Price per 100g` and `Profit`.
+
+Before building pivots, join `orders[Customer ID]` to `customers[Customer ID]` and `orders[Product ID]` to `products[Product ID]`. The `Product` row in Dataset Features above should be read as `Product ID` plus the six product-sheet attributes.
